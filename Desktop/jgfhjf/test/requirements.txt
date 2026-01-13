@@ -6,4 +6,5 @@ langchain-openai
 qdrant-client
 sentence-transformers
 pypdf
-python-multipart
+langchain-groq
+python-dotenv
